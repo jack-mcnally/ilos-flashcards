@@ -1,0 +1,13 @@
+{
+  "name": "Law of the Sea — Flashcards",
+  "short_name": "ILOS Cards",
+  "description": "International Law of the Sea flashcard study app",
+  "start_url": "/ilos-flashcards/",
+  "display": "standalone",
+  "background_color": "#030d18",
+  "theme_color": "#030d18",
+  "icons": [
+    { "src": "/ilos-flashcards/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "/ilos-flashcards/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}
